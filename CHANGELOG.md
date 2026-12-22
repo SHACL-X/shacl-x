@@ -1,3 +1,27 @@
+## [1.5.9](https://github.com/SHACL-X/shacl-x/compare/1.5.8...1.5.9) (2026-12-22)
+
+### Dependency updates
+
+* **core-deps:** update alpine docker tag to v3.25.1 ([c628882](https://github.com/SHACL-X/shacl-x/commit/c628882ad4d4322b7daea391a2b01719b2729e74))
+* **deps:** update dependency maven to v3.10.1 ([424de78](https://github.com/SHACL-X/shacl-x/commit/424de787d28dde43aa38ccecacb5920f6448e521))
+* **deps:** update dependency maven to v3.10.2 ([543282f](https://github.com/SHACL-X/shacl-x/commit/543282f3722111eded25a215359248c10de6067e))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([0168e26](https://github.com/SHACL-X/shacl-x/commit/0168e265111c35be545647076a00d8634f3fd12f))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([3ff8072](https://github.com/SHACL-X/shacl-x/commit/3ff8072f2def9318b19a80903e24ab11a8fe962a))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-java action to v6.2.0 ([cf22049](https://github.com/SHACL-X/shacl-x/commit/cf22049d5341856b8772dc59c0cfe948ecdc7740))
+* **deps:** update actions/setup-java action to v6.3.0 ([0a07bf2](https://github.com/SHACL-X/shacl-x/commit/0a07bf24793d566895857d1499663d0a8503e2e5))
+* **deps:** update actions/setup-node action to v7.2.0 ([1f37d2c](https://github.com/SHACL-X/shacl-x/commit/1f37d2c4f426d9a78a39de08eb7e6af3091d8105))
+* **deps:** update dependency node to v24.22.3 ([b91750f](https://github.com/SHACL-X/shacl-x/commit/b91750fe449895d0c83197b5a0a2305beee2aea3))
+* **deps:** update dependency node to v24.23.0 ([b099190](https://github.com/SHACL-X/shacl-x/commit/b099190db8d80c8320443de1b2ac67086fed3154))
+* **deps:** update dependency node to v26 ([afebcf7](https://github.com/SHACL-X/shacl-x/commit/afebcf754f17c860f85c98396e5bc46081df5613))
+* **deps:** update docker/login-action action to v4.8.0 ([c369cf3](https://github.com/SHACL-X/shacl-x/commit/c369cf3add5291c425edc13613003d75cb3ff3f7))
+
+### General maintenance
+
+* setting next snapshot version [skip ci] ([b2aa5b2](https://github.com/SHACL-X/shacl-x/commit/b2aa5b2f064cbd109c1bcafba0cbf228a3971f4a))
+
 ## [1.5.8](https://github.com/SHACL-X/shacl-x/compare/1.5.7...1.5.8) (2026-10-28)
 
 ### Dependency updates
